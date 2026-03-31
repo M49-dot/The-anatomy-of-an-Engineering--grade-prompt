@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apex Pro Mechanical Keyboard | Premium Gaming & Typing Experience</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVJkEZSMUqkRQn4l7SFOVTDBusyezqDa0D65AdY3itVFc7lvzCZAyV2ecMZNXkaKpl5+S+xwAA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="product-styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>KeyForge</h1>
+                </div>
+                <nav class="navbar">
+                    <ul class="nav-list">
+                        <li><a href="#" class="nav-link">Shop</a></li>
+                        <li><a href="#" class="nav-link">About</a></li>
+                        <li><a href="#" class="nav-link">Reviews</a></li>
+                        <li><a href="#" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <button class="icon-btn" aria-label="Search">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <button class="icon-btn cart-btn" aria-label="Shopping Cart" id="cartBtn">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <div class="container">
+            <a href="#">Home</a>
+            <span>/</span>
+            <a href="#">Keyboards</a>
+            <span>/</span>
+            <span>Apex Pro</span>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="product-page">
+        <div class="container">
+            <!-- Product Grid -->
+            <div class="product-grid">
+                <!-- Image Gallery -->
+                <section class="gallery-section">
+                    <!-- Main Image -->
+                    <div class="main-gallery">
+                        <img 
+                            id="mainImage" 
+                            src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600'%3E%3Crect fill='%23f3f4f6' width='600' height='600'/%3E%3Ctext x='50%' y='50%' font-size='24' fill='%239ca3af' text-anchor='middle' dominant-baseline='middle'%3EPremium Mechanical Keyboard%3C/text%3E%3C/svg%3E" 
+                            alt="Apex Pro Mechanical Keyboard" 
+                            class="main-image">
+                        <div class="gallery-badge">New</div>
+                        <button class="gallery-btn fullscreen-btn" id="fullscreenBtn" aria-label="Fullscreen">
+                            <i class="fas fa-expand"></i>
+                        </button>
+                    </div>
+
+                    <!-- Thumbnail Gallery -->
+                    <div class="thumbnail-gallery" id="thumbnailGallery">
+                        <button class="thumbnail" data-index="0" aria-label="View image 1">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100'%3E%3Crect fill='%23e5e7eb' width='100' height='100'/%3E%3Ctext x='50%' y='50%' font-size='12' fill='%236b7280' text-anchor='middle' dominant-baseline='middle'%3EFront View%3C/text%3E%3C/svg%3E" alt="Front view">
+                        </button>
+                        <button class="thumbnail" data-index="1" aria-label="View image 2">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100'%3E%3Crect fill='%23e5e7eb' width='100' height='100'/%3E%3Ctext x='50%' y='50%' font-size='12' fill='%236b7280' text-anchor='middle' dominant-baseline='middle'%3ETop View%3C/text%3E%3C/svg%3E" alt="Top view">
+                        </button>
+                        <button class="thumbnail" data-index="2" aria-label="View image 3">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100'%3E%3Crect fill='%23e5e7eb' width='100' height='100'/%3E%3Ctext x='50%' y='50%' font-size='12' fill='%236b7280' text-anchor='middle' dominant-baseline='middle'%3EDetail%3C/text%3E%3C/svg%3E" alt="Detail view">
+                        </button>
+                        <button class="thumbnail" data-index="3" aria-label="View image 4">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100'%3E%3Crect fill='%23e5e7eb' width='100' height='100'/%3E%3Ctext x='50%' y='50%' font-size='12' fill='%236b7280' text-anchor='middle' dominant-baseline='middle'%3EBuild%3C/text%3E%3C/svg%3E" alt="Build view">
+                        </button>
+                    </div>
+
+                    <!-- Lightbox Modal -->
+                    <div class="lightbox" id="lightbox">
+                        <div class="lightbox-content">
+                            <button class="lightbox-close" id="lightboxClose" aria-label="Close">
+                                <i class="fas fa-times"></i>
+                            </button>
+                            <button class="lightbox-nav prev" id="lightboxPrev" aria-label="Previous image">
+                                <i class="fas fa-chevron-left"></i>
+                            </button>
+                            <img id="lightboxImage" src="" alt="Full size image" class="lightbox-image">
+                            <button class="lightbox-nav next" id="lightboxNext" aria-label="Next image">
+                                <i class="fas fa-chevron-right"></i>
+                            </button>
+                            <div class="lightbox-counter">
+                                <span id="currentImage">1</span> / <span id="totalImages">4</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Product Info -->
+                <section class="product-info">
+                    <!-- Header -->
+                    <div class="product-header">
+                        <div class="rating">
+                            <div class="stars" data-rating="4.8">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="review-count">(328 reviews)</span>
+                        </div>
+                        <h1 class="product-title">Apex Pro Mechanical Keyboard</h1>
+                        <p class="product-subtitle">Premium 75% Layout | RGB Hotswap | Wireless & Wired</p>
+                    </div>
+
+                    <!-- Price Section -->
+                    <div class="price-section">
+                        <div class="price-container">
+                            <span class="original-price">$349.99</span>
+                            <span class="current-price">$279.99</span>
+                            <span class="discount-badge">-20%</span>
+                        </div>
+                        <p class="price-note">Free shipping on orders over $100</p>
+                    </div>
+
+                    <!-- Stock Status -->
+                    <div class="stock-status">
+                        <span class="in-stock">In Stock</span>
+                        <span class="stock-count">Only 12 left in stock</span>
+                    </div>
+
+                    <!-- Variants Section -->
+                    <section class="variants-section">
+                        <!-- Switch Type -->
+                        <div class="variant-group">
+                            <label class="variant-label">
+                                <span class="label-text">Switch Type</span>
+                                <span class="label-required">*</span>
+                            </label>
+                            <div class="variant-options" id="switchVariant">
+                                <button class="variant-btn active" data-value="linear-red">
+                                    <span class="variant-color red"></span>
+                                    <span class="variant-name">Linear Red</span>
+                                </button>
+                                <button class="variant-btn" data-value="tactile-brown">
+                                    <span class="variant-color brown"></span>
+                                    <span class="variant-name">Tactile Brown</span>
+                                </button>
+                                <button class="variant-btn" data-value="clicky-blue">
+                                    <span class="variant-color blue"></span>
+                                    <span class="variant-name">Clicky Blue</span>
+                                </button>
+                                <button class="variant-btn out-of-stock" data-value="silent-black">
+                                    <span class="variant-color black"></span>
+                                    <span class="variant-name">Silent Black</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Keycap Set -->
+                        <div class="variant-group">
+                            <label class="variant-label">
+                                <span class="label-text">Keycap Material</span>
+                                <span class="label-required">*</span>
+                            </label>
+                            <div class="variant-options" id="keycapVariant">
+                                <button class="variant-btn active" data-value="abs-double-shot">
+                                    <span class="variant-dot"></span>
+                                    <span class="variant-name">ABS Double Shot</span>
+                                </button>
+                                <button class="variant-btn" data-value="pbt-dye-sub">
+                                    <span class="variant-dot"></span>
+                                    <span class="variant-name">PBT Dye Sub</span>
+                                    <span class="variant-price">+$25</span>
+                                </button>
+                                <button class="variant-btn" data-value="pbt-cherry">
+                                    <span class="variant-dot"></span>
+                                    <span class="variant-name">PBT Cherry Profile</span>
+                                    <span class="variant-price">+$40</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Color Option -->
+                        <div class="variant-group">
+                            <label class="variant-label">
+                                <span class="label-text">Chassis Color</span>
+                                <span class="label-required">*</span>
+                            </label>
+                            <div class="variant-options color-options" id="colorVariant">
+                                <button class="color-btn active" data-value="black" style="--color: #1f2937;" title="Black">
+                                    <span class="color-swatch"></span>
+                                </button>
+                                <button class="color-btn" data-value="white" style="--color: #f3f4f6;" title="White">
+                                    <span class="color-swatch"></span>
+                                </button>
+                                <button class="color-btn" data-value="silver" style="--color: #d1d5db;" title="Silver">
+                                    <span class="color-swatch"></span>
+                                </button>
+                                <button class="color-btn" data-value="navy" style="--color: #1e3a8a;" title="Navy Blue">
+                                    <span class="color-swatch"></span>
+                                </button>
+                                <button class="color-btn out-of-stock" data-value="rose" style="--color: #ec4899;" title="Rose Gold">
+                                    <span class="color-swatch"></span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Connectivity -->
+                        <div class="variant-group">
+                            <label class="variant-label">
+                                <span class="label-text">Connectivity</span>
+                                <span class="label-required">*</span>
+                            </label>
+                            <div class="variant-options" id="connectivityVariant">
+                                <button class="variant-btn active" data-value="2-4ghz">
+                                    <span class="variant-name">2.4GHz Wireless</span>
+                                </button>
+                                <button class="variant-btn" data-value="bluetooth">
+                                    <span class="variant-name">Bluetooth</span>
+                                </button>
+                                <button class="variant-btn" data-value="wired">
+                                    <span class="variant-name">Wired USB-C</span>
+                                    <span class="variant-price">-$30</span>
+                                </button>
+                                <button class="variant-btn" data-value="all-in-one">
+                                    <span class="variant-name">All-in-One</span>
+                                    <span class="variant-price">+$50</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Quantity -->
+                        <div class="variant-group">
+                            <label class="variant-label" for="quantity">
+                                <span class="label-text">Quantity</span>
+                            </label>
+                            <div class="quantity-selector">
+                                <button class="qty-btn" id="qtyMinus" aria-label="Decrease quantity">−</button>
+                                <input type="number" id="quantity" min="1" max="10" value="1" aria-label="Quantity">
+                                <button class="qty-btn" id="qtyPlus" aria-label="Increase quantity">+</button>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Action Buttons -->
+                    <div class="action-buttons">
+                        <button class="btn btn-primary" id="addToCartBtn">
+                            Add to Cart
+                        </button>
+                        <button class="btn btn-secondary" id="wishlistBtn" aria-label="Add to wishlist">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+
+                    <!-- Product Highlights -->
+                    <div class="highlights">
+                        <div class="highlight-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>2-Year Warranty</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-truck"></i>
+                            <span>Free Shipping</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-redo"></i>
+                            <span>30-Day Returns</span>
+                        </div>
+                    </div>
+
+                    <!-- Share Section -->
+                    <div class="share-section">
+                        <span class="share-label">Share:</span>
+                        <div class="share-buttons">
+                            <button class="share-btn" aria-label="Share on Facebook">
+                                <i class="fab fa-facebook-f"></i>
+                            </button>
+                            <button class="share-btn" aria-label="Share on Twitter">
+                                <i class="fab fa-twitter"></i>
+                            </button>
+                            <button class="share-btn" aria-label="Share on Pinterest">
+                                <i class="fab fa-pinterest"></i>
+                            </button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Product Details Tabs -->
+            <section class="product-details">
+                <div class="tabs">
+                    <button class="tab-btn active" data-tab="description">Description</button>
+                    <button class="tab-btn" data-tab="specifications">Specifications</button>
+                    <button class="tab-btn" data-tab="reviews">Reviews</button>
+                </div>
+
+                <!-- Description Tab -->
+                <div class="tab-content active" id="description">
+                    <h3>Premium Mechanical Keyboard for Professionals</h3>
+                    <p>Experience the pinnacle of mechanical keyboard craftsmanship with the Apex Pro. Engineered for gamers and professionals who demand the absolute best in performance and aesthetics.</p>
+                    <h4>Key Features:</h4>
+                    <ul class="feature-list">
+                        <li>Hot-swappable RGB switches</li>
+                        <li>Aluminum chassis with premium materials</li>
+                        <li>Wireless and wired connectivity options</li>
+                        <li>Programmable keys with onboard memory</li>
+                        <li>Per-key RGB lighting with 16.8M colors</li>
+                        <li>2000Hz polling rate (wired mode)</li>
+                        <li>Custom stabilizers for optimal key feel</li>
+                    </ul>
+                </div>
+
+                <!-- Specifications Tab -->
+                <div class="tab-content" id="specifications">
+                    <table class="specs-table">
+                        <tbody>
+                            <tr>
+                                <td class="spec-label">Layout</td>
+                                <td>75% (84 keys)</td>
+                            </tr>
+                            <tr>
+                                <td class="spec-label">Switch Type</td>
+                                <td>Hot-swappable Mechanical</td>
+                            </tr>
+                            <tr>
+                                <td class="spec-label">Polling Rate</td>
+                                <td>2000Hz (wired), 125Hz (wireless)</td>
+                            </tr>
+                            <tr>
+                                <td class="spec-label">Connectivity</td>
+                                <td>Wireless (2.4GHz), Bluetooth 5.0, Wired USB-C</td>
+                            </tr>
+                            <tr>
+                                <td class="spec-label">Battery Life</td>
+                                <td>Up to 50 hours (2.4GHz mode)</td>
+                            </tr>
+                            <tr>
+                                <td class="spec-label">RGB Lighting</td>
+                                <td>Per-key RGB, 16.8M colors</td>
+                            </tr>
+                            <tr>
+                                <td class="spec-label">Weight</td>
+                                <td>920g (without keycaps)</td>
+                            </tr>
+                            <tr>
+                                <td class="spec-label">Warranty</td>
+                                <td>2 Years</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Reviews Tab -->
+                <div class="tab-content" id="reviews">
+                    <div class="reviews-summary">
+                        <div class="rating-overview">
+                            <div class="overall-rating">4.8</div>
+                            <div class="rating-distribution">
+                                <div class="rating-bar">
+                                    <span class="bar-label">5★</span>
+                                    <div class="bar"><div class="bar-fill" style="width: 75%"></div></div>
+                                    <span class="bar-count">246</span>
+                                </div>
+                                <div class="rating-bar">
+                                    <span class="bar-label">4★</span>
+                                    <div class="bar"><div class="bar-fill" style="width: 15%"></div></div>
+                                    <span class="bar-count">50</span>
+                                </div>
+                                <div class="rating-bar">
+                                    <span class="bar-label">3★</span>
+                                    <div class="bar"><div class="bar-fill" style="width: 7%"></div></div>
+                                    <span class="bar-count">23</span>
+                                </div>
+                                <div class="rating-bar">
+                                    <span class="bar-label">2★</span>
+                                    <div class="bar"><div class="bar-fill" style="width: 2%"></div></div>
+                                    <span class="bar-count">7</span>
+                                </div>
+                                <div class="rating-bar">
+                                    <span class="bar-label">1★</span>
+                                    <div class="bar"><div class="bar-fill" style="width: 1%"></div></div>
+                                    <span class="bar-count">2</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="reviews-list">
+                        <div class="review-item">
+                            <div class="review-header">
+                                <div>
+                                    <h4>Absolutely Premium Quality</h4>
+                                    <div class="review-rating">★★★★★</div>
+                                </div>
+                                <span class="review-date">2 days ago</span>
+                            </div>
+                            <p class="review-text">Best keyboard I've ever owned. The build quality is exceptional and the switches feel smooth. Worth every penny!</p>
+                            <div class="review-footer">
+                                <span class="reviewer">John Developer</span>
+                                <span class="verified">✓ Verified Purchase</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Related Products -->
+            <section class="related-products">
+                <h2 class="section-title">You Might Also Like</h2>
+                <div class="related-grid">
+                    <div class="related-card">
+                        <div class="related-image">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='250' height='250'%3E%3Crect fill='%23f3f4f6' width='250' height='250'/%3E%3Ctext x='50%' y='50%' font-size='14' fill='%236b7280' text-anchor='middle' dominant-baseline='middle'%3EProduct Image%3C/text%3E%3C/svg%3E" alt="Related product">
+                        </div>
+                        <h3>Keycap Set Pro</h3>
+                        <p class="related-price">$79.99</p>
+                    </div>
+                    <div class="related-card">
+                        <div class="related-image">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='250' height='250'%3E%3Crect fill='%23f3f4f6' width='250' height='250'/%3E%3Ctext x='50%' y='50%' font-size='14' fill='%236b7280' text-anchor='middle' dominant-baseline='middle'%3EProduct Image%3C/text%3E%3C/svg%3E" alt="Related product">
+                        </div>
+                        <h3>Stabilizer Kit</h3>
+                        <p class="related-price">$34.99</p>
+                    </div>
+                    <div class="related-card">
+                        <div class="related-image">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='250' height='250'%3E%3Crect fill='%23f3f4f6' width='250' height='250'/%3E%3Ctext x='50%' y='50%' font-size='14' fill='%236b7280' text-anchor='middle' dominant-baseline='middle'%3EProduct Image%3C/text%3E%3C/svg%3E" alt="Related product">
+                        </div>
+                        <h3>Desk Mat XL</h3>
+                        <p class="related-price">$44.99</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast"></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 KeyForge Premium Keyboards. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="product-script.js"></script>
+</body>
+</html>
